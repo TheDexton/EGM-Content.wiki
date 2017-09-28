@@ -13,8 +13,8 @@ Das Programm ist ziemlich selbsterklärend, hier eine kleine Anleitung:
 
 Nun muss nur noch der Garry's Mod Addons Ordner ausgewählt werden. Wer nicht weiß, wo dieser bei einem ist kann dies kurz nachprüfen:
 
-    > Steam öffnen -> Bibliothek -> Rechtsklick auf Garry's Mod -> Eigenschaften -> Lokale Dateien -> Lokale Dateien durchsuchen
-   >  Nun sollte sich ein neues Fenster geöffnet haben. Dort in garrysmod/addons navigieren.
+    > Steam öffnen ⮕ Bibliothek ⮕ Rechtsklick auf Garry's Mod ⮕ Eigenschaften ⮕ Lokale Dateien ⮕ Lokale Dateien durchsuchen
+    > Nun sollte sich ein neues Fenster geöffnet haben. Dort in garrysmod/addons navigieren.
 
 
 Zu diesem Pfad müsst ihr dann auch im Programm navigieren.
