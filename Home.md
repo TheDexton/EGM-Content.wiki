@@ -2,7 +2,8 @@ Changelog
 
 EGM - Texture Fixer Changelog
 
-Links:
+## Links:
+
 [Zum Wiki Eintrag](https://www.einfach-gaming.de/wiki/entry/142-texture-fixer/)
 
 [Github Download Mirrors](https://github.com/TheDexton/EGM-Content)
@@ -10,7 +11,7 @@ Links:
 [Coming soon] Github Source Repo
 
 
-FAQ
+## FAQ
 
 
 Q: Wie melde ich einen Bug?
@@ -34,7 +35,7 @@ A: Noch nicht, der Source Code Release ist aber zwischen Version 1.0.0.3 und 1.0
 Davor muss noch ein wenig Code aufgeräumt werden.
 
 
-Changelog:
+## Changelog:
 
 Initial Relase - 1.0.0.1
 
